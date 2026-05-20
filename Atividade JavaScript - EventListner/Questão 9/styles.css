@@ -1,0 +1,10 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+    transition: 0.5s;
+}
+
+.escuro{
+    background-color: black;
+    color: white;
+}

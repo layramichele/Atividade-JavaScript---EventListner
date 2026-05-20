@@ -1,0 +1,14 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+}
+
+.estrela{
+    font-size: 40px;
+    cursor: pointer;
+    color: gray;
+}
+
+.estrela:hover{
+    color: gold;
+}

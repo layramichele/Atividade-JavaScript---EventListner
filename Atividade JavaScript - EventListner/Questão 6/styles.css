@@ -1,0 +1,12 @@
+body{
+    text-align: center;
+    margin-top: 50px;
+}
+
+#lampada{
+    width: 200px;
+    height: 200px;
+    background-color: yellow;
+    margin: 20px auto;
+    border-radius: 50%;
+}
